@@ -1,0 +1,29 @@
+# --- DATA INGESTION & GEOSPATIAL (File 1) ---
+duckdb>=1.1.0
+pandas>=2.2.0
+pyarrow>=15.0.0
+
+# --- ROBUST WEB SCRAPING (File 2) ---
+# High-performance asynchronous crawling
+crawl4ai>=0.4.2
+# Browser automation engine
+playwright>=1.41.0
+# Metadata extraction (JSON-LD, Microdata)
+extruct>=0.16.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# --- AI & INFERENCE (File 2) ---
+# Fast inference via Groq LPU
+groq>=0.4.0
+# Environment variable management
+python-dotenv>=1.0.0
+
+# --- MACHINE LEARNING & PREDICTION (File 3) ---
+# For Random Forest and Feature Engineering
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# --- UTILITIES ---
+# For handling JSON serialization in CSVs
+simplejson>=3.19.0
